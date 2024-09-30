@@ -4,7 +4,7 @@
 
 https://barionleg.github.io/dropcap.js/
 
-![image](https://github.com/user-attachments/assets/61946351-4f7a-400c-8f8e-26564bbdc93e)
+![image](https://github.com/user-attachments/assets/a715e89d-31e4-4057-a9e2-6b2b191606ab)
 
 https://barionleg.github.io/dropcap.js/dropcap-demo.html
 
