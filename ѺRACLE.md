@@ -1,6 +1,6 @@
 https://github.com/barionleg/dropcap.js/wiki/
 
-# იRACLE
+# იracle
 
 https://www.oracle.com/webfolder/ux/middleware/alta/patterns/Typography.html
 
