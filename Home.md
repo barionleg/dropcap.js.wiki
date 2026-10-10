@@ -1,6 +1,7 @@
-[Welcome to the dropcap.js wiki!
-](https://github.com/barionleg/dropcap.js/wiki)
+[Welcome to the dropcap.js wiki!](https://github.com/barionleg/dropcap.js/wiki)
 
+
+lokalt:  G:\Clones_github\dropcap.js
 
 https://barionleg.github.io/dropcap.js/
 
