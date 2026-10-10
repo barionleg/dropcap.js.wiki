@@ -13,6 +13,10 @@ https://barionleg.github.io/dropcap.js/dropcap-demo3.html
 
 <img width="945" height="540" alt="image" src="https://github.com/user-attachments/assets/36d3fc1a-311f-4291-9e1d-a0b82754190a" />
 
+it arrive nearly such:
+
+<img width="443" height="445" alt="image" src="https://github.com/user-attachments/assets/5890b009-2f9c-4239-b427-f2f57441065b" />
+
 
 https://barionleg.github.io/dropcap.js/dropcap-demo-translit.html
 
