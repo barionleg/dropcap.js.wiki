@@ -25,3 +25,9 @@ https://barionleg.github.io/dropcap.js/dropcap-demo-translit.html
 https://barionleg.github.io/dropcap.js/dropcap-demo2.html
 
 ![image](https://github.com/user-attachments/assets/ae35a689-96b5-49d7-9189-af1c30b02832)
+
+https://barionleg.github.io/dropcap.js/kodbook/kbltab.pdf
+
+<img width="454" height="478" alt="image" src="https://github.com/user-attachments/assets/bb35bd36-fc35-4e4d-849c-6b683e649f3b" />
+
+
