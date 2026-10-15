@@ -18,9 +18,14 @@ it arrive nearly such:
 <img width="443" height="445" alt="image" src="https://github.com/user-attachments/assets/5890b009-2f9c-4239-b427-f2f57441065b" />
 
 
-https://barionleg.github.io/dropcap.js/dropcap-demo-translit.html
+<!--https://barionleg.github.io/dropcap.js/dropcap-demo-translit.html-->
 
-![image](https://github.com/user-attachments/assets/e8372f88-2589-49f8-8275-61d73e8cffe1)
+<!-- ![image](https://github.com/user-attachments/assets/e8372f88-2589-49f8-8275-61d73e8cffe1)-->
+
+https://barionleg.github.io/dropcap.js/dropcap-demo.html
+
+<img width="946" height="498" alt="image" src="https://github.com/user-attachments/assets/09847e3c-7a8c-4ebe-85c9-8294ec5cb91f" />
+
 
 https://barionleg.github.io/dropcap.js/dropcap-demo2.html
 
