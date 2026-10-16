@@ -24,3 +24,17 @@ https://barionleg.github.io/dropcap.js/kodbook/language-list-293.html
 
 
 <!--<img width="190" height="540" alt="image" src="https://github.com/user-attachments/assets/3bc73a97-ff87-437f-8d5c-b0fbe959ca96" />-->
+
+
+https://barionleg.github.io/dropcap.js/kodbook/language-list-279.html
+
+
+<img width="552" height="500" alt="image" src="https://github.com/user-attachments/assets/19e01d43-5849-4915-abd3-692162fc63c7" />
+
+
+Georgian Range: 10A0–10FF 
+
+https://barionleg.github.io/dropcap.js/kodbook/U10A0.pdf
+
+
+
