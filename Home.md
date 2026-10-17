@@ -1,5 +1,8 @@
 [Welcome to the dropcap.js wiki!](https://github.com/barionleg/dropcap.js/wiki)
 
+[Ⰹ](https://ka.wikipedia.org/wiki/კირილური_ასოების_სია) კირილური_ასოების_სია
+
+ 
 
 lokalt:  G:\Clones_github\dropcap.js
 
