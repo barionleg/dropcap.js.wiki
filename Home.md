@@ -6,7 +6,7 @@
 [<img width="94" height="40" alt="image" src="https://github.com/user-attachments/assets/32990823-41ed-471b-80c1-d4c29cc42d72" />
 ](https://commons.wikimedia.org/wiki/File:Cyrillic_small_letter_open_at_bottom_O.svg)
 
-[,რომ ახსოვდეთ ამის სწორად $წერა](https://github.com/barionleg/dropcap.js/wiki/тѺRACLE-ѺтI)
+[ი, რომ ახსოვდეთ ამის სწორად $წერა](https://github.com/barionleg/dropcap.js/wiki/тѺRACLE-ѺтI)
 
 გაინტერესებთ, თუ რას უდრის $ (dÅ) სიმბოლო ~~იკრალის~~, ~~ირკალის~~, ირაკლის ალტერნატიულ ვრეალიტეტში სიმერული ტეტიურად?
 
