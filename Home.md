@@ -48,6 +48,11 @@ https://barionleg.github.io/dropcap.js/kodbook/kbltab.pdf
 
 <img width="937" height="472" alt="image" src="https://github.com/user-attachments/assets/4b8f3ec8-d2d0-46c8-9071-1f001f775fbe" />
 
+CAP_egalite
+
+<img width="938" height="469" alt="image" src="https://github.com/user-attachments/assets/9f7441a5-0607-4432-8647-1d1088b88fef" />
+
+
 ___
 ___
 
