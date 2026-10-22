@@ -88,9 +88,9 @@ As Denarius Dupondius Quinarius Sestertius
 # [©åtta comb (Regional indicator symbol)](https://en.wikipedia.org/wiki/Regional_indicator_symbol)
 
 [🇫🇷](https://en.wikipedia.org/wiki/🇫🇷)  
-<img width="330" height="217" alt="image" src="https://github.com/user-attachments/assets/81fbc07f-609b-4802-9742-49c699817dfa" />
-<img width="330" height="216" alt="image" src="https://github.com/user-attachments/assets/6b5a2249-dca6-4137-9b77-34256c9c0985" />
-<img width="330" height="236" alt="image" src="https://github.com/user-attachments/assets/4db80b6b-6f9c-46da-8b6e-03b99d84e03c" />
+<img width="60" height="40" alt="image" src="https://github.com/user-attachments/assets/81fbc07f-609b-4802-9742-49c699817dfa" />
+<img width="60" height="40" alt="image" src="https://github.com/user-attachments/assets/6b5a2249-dca6-4137-9b77-34256c9c0985" />
+<img width="60" height="40" alt="image" src="https://github.com/user-attachments/assets/4db80b6b-6f9c-46da-8b6e-03b99d84e03c" />
 
 
 <!-- [vexillological symbol or pictogram in black and white showing the different uses of the flag](https://upload.wikimedia.org/wikipedia/commons/6/6f/FIAV_111000.svg) 
@@ -101,6 +101,10 @@ As Denarius Dupondius Quinarius Sestertius
 
 [🇷🇺](https://en.wikipedia.org/wiki/🇷🇺)
 
+<img width="60" height="40" alt="image" src="https://github.com/user-attachments/assets/e325129e-0502-4855-a484-272417e39603" />
+<img width="60" height="40" alt="image" src="https://github.com/user-attachments/assets/faf0c655-31b6-4637-965e-1e9cda1c6fed" />
+<img width="60" height="38" alt="image" src="https://github.com/user-attachments/assets/66ff02c4-7367-461b-8e3e-e7b0473529ae" />
+<img width="60" height="43" alt="image" src="https://github.com/user-attachments/assets/31f38ce8-80ef-4481-9db4-d9440aaa77e5" />
 
 ___
 ___
