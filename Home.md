@@ -59,6 +59,13 @@ ___
 
 # ⱥ Ⱡ ⱡ Ɫ  [o º Masculine ordinal indicator](https://en.wikipedia.org/wiki/Latin-1_Supplement#:~:text=U%2B00BA-,%C2%BA,-%7B%5Cdisplaystyle%20%5Cmathrm%20%7B%5E%7Bo) [° degree symbol](https://en.wikipedia.org/wiki/Latin-1_Supplement#:~:text=U%2B00B0-,%C2%B0,-%7B%5Cdisplaystyle%20%5E%7B%5Ccirc%20%7D%7D)
 
+[Unicode_subscripts_and_superscripts](https://en.wikipedia.org/wiki/Unicode_subscripts_and_superscripts)
+
+<img width="425" height="152" alt="image" src="https://github.com/user-attachments/assets/36f73bbe-4faa-40b7-a410-48597e8b9fca" />
+
+# [ₙ](https://www.compart.com/en/unicode/block/U+2070)
+
+
 ### [extended-C](https://en.wikipedia.org/wiki/Latin_Extended-C)
 
 [<img width="529" height="177" alt="image" src="https://github.com/user-attachments/assets/829866f5-becf-4b7a-bea6-e32aef865605" />
@@ -75,6 +82,17 @@ geo-spectrum-sygns [Ad CS](https://en.wikipedia.org/wiki/Currency_symbol)
 ```
 As Denarius Dupondius Quinarius Sestertius
 ```
+
+# control key comb
+
+# [©åtta comb (Regional indicator symbol)](https://en.wikipedia.org/wiki/Regional_indicator_symbol)
+
+[🇫🇷](https://en.wikipedia.org/wiki/) [vexillological symbol or pictogram in black and white showing the different uses of the flag](https://upload.wikimedia.org/wikipedia/commons/6/6f/FIAV_111000.svg) 
+
+
+Small  vexillological symbol or pictogram in black and white showing the different uses of the flag Small  vexillological symbol or pictogram in black and white showing the different uses of the flag Reverse side is mirror image of obverse side [RU](https://en.wikipedia.org/wiki/Russia)
+
+
 ___
 ___
 
