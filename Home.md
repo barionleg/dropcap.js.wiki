@@ -44,4 +44,12 @@ https://barionleg.github.io/dropcap.js/kodbook/kbltab.pdf
 
 <img width="454" height="478" alt="image" src="https://github.com/user-attachments/assets/bb35bd36-fc35-4e4d-849c-6b683e649f3b" />
 
+[https://barionleg.github.io/dropcap.js/dropcap-demo3.html](https://barionleg.github.io/dropcap.js/dropcap-demo3.html#:~:text=%E1%83%A1%E1%83%90%E1%83%AD%E1%83%98%E1%83%A0%E1%83%9D%20%E1%83%AC%E1%83%94%E1%83%A1%E1%83%A1%20%E1%83%90%E1%83%9C%E1%83%98%E1%83%AD%E1%83%94%E1%83%91%E1%83%A1.-,%E1%B2%B0%E1%B2%90%E1%B2%94,-HAE%20U%2B10F0)
+
+<img width="937" height="475" alt="image" src="https://github.com/user-attachments/assets/fc734c94-9c88-4d6e-8386-bf089ceda3de" />
+
+
+ᲐᲖᲔრტყ
+ᲥᲡფგჰჯ
+ᲬᲮჩვბ
 
