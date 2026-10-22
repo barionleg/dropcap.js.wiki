@@ -106,6 +106,20 @@ As Denarius Dupondius Quinarius Sestertius
 <img width="60" height="38" alt="image" src="https://github.com/user-attachments/assets/66ff02c4-7367-461b-8e3e-e7b0473529ae" />
 <img width="60" height="43" alt="image" src="https://github.com/user-attachments/assets/31f38ce8-80ef-4481-9db4-d9440aaa77e5" />
 
+
+[◌ꙶ](https://ru.wikipedia.org/wiki/Кириллица_в_Юникоде)
+
+# [Ⓑ](https://en.wikipedia.org/wiki/Enclosed_Alphanumerics)
+
+# [Ctrl+⇧ Shift+Esc  Open task manager](https://en.wikipedia.org/wiki/Control_key)
+
+[🇬🇪](https://en.wikipedia.org/wiki/🇬🇪)
+
+<img width="60" height="40" alt="image" src="https://github.com/user-attachments/assets/fbf7bc4f-ec85-4c01-b8a5-19bd6978b58a" />
+<img width="60" height="40" alt="image" src="https://github.com/user-attachments/assets/faf0c655-31b6-4637-965e-1e9cda1c6fed" />
+<img width="60" height="38" alt="image" src="https://github.com/user-attachments/assets/66ff02c4-7367-461b-8e3e-e7b0473529ae" />
+<img width="60" height="43" alt="image" src="https://github.com/user-attachments/assets/31f38ce8-80ef-4481-9db4-d9440aaa77e5" />
+
 ___
 ___
 
