@@ -120,6 +120,10 @@ As Denarius Dupondius Quinarius Sestertius
 <img width="60" height="38" alt="image" src="https://github.com/user-attachments/assets/66ff02c4-7367-461b-8e3e-e7b0473529ae" />
 <img width="60" height="43" alt="image" src="https://github.com/user-attachments/assets/31f38ce8-80ef-4481-9db4-d9440aaa77e5" />
 
+[Unix_history-simple](https://upload.wikimedia.org/wikipedia/commons/7/77/Unix_history-simple.svg)
+
+[<img width="80" height="40" alt="image" src="https://github.com/user-attachments/assets/d153f44b-b353-4f08-9e5e-787261b6bc8a" />
+](https://upload.wikimedia.org/wikipedia/commons/7/77/Unix_history-simple.svg)
 ___
 ___
 
