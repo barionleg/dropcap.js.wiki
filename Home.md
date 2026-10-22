@@ -68,10 +68,13 @@ ___
 
 troffeys are back:  
 
-geo-spectrum-sygns
+geo-spectrum-sygns [Ad CS](https://en.wikipedia.org/wiki/Currency_symbol)
 
-# ؋฿₵₡¢៛$₫֏€ƒF₲₴₭₾₼₦₱£﷼៛៛₽៛៛₹रूරු૱௹꠸Rs₪⃀৳₺₸₮₩¥円元₳Դր.₢$₰₯₠₤ℒ𝓈₶₥ℳPtsℛℳ₷𐆚 &#65944 0xF0𐆘𐆖𐆙𐆗𐆘¤
+# ؋฿₵₡¢៛$₫֏€ƒF₲₴₭₾₼₦₱£﷼៛៛₽៛៛₹रूරු૱௹꠸Rs₪⃀৳₺₸₮₩¥円元₳Դր.₢$₰₯₠₤ℒ𝓈₶₥ℳPtsℛℳ₷ 
 
+```
+As Denarius Dupondius Quinarius Sestertius
+```
 ___
 ___
 
