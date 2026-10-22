@@ -52,6 +52,21 @@ CAP_egalite
 
 <img width="938" height="469" alt="image" src="https://github.com/user-attachments/assets/9f7441a5-0607-4432-8647-1d1088b88fef" />
 
+___
+___
+
+   ## in creation of Georgian Keyboard for (me) coders (koders)
+
+# ⱥ Ⱡ ⱡ Ɫ  [o º Masculine ordinal indicator](https://en.wikipedia.org/wiki/Latin-1_Supplement#:~:text=U%2B00BA-,%C2%BA,-%7B%5Cdisplaystyle%20%5Cmathrm%20%7B%5E%7Bo) [° degree symbol](https://en.wikipedia.org/wiki/Latin-1_Supplement#:~:text=U%2B00B0-,%C2%B0,-%7B%5Cdisplaystyle%20%5E%7B%5Ccirc%20%7D%7D)
+
+### [extended-C](https://en.wikipedia.org/wiki/Latin_Extended-C)
+
+[<img width="529" height="177" alt="image" src="https://github.com/user-attachments/assets/829866f5-becf-4b7a-bea6-e32aef865605" />
+](https://en.wikipedia.org/wiki/Latin_Extended-C)
+
+#### [other extended](https://en.wikipedia.org/wiki/Unicode_subscripts_and_superscripts%E2%81%BC)
+
+
 
 ___
 ___
