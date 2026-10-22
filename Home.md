@@ -124,6 +124,16 @@ As Denarius Dupondius Quinarius Sestertius
 
 [<img width="80" height="40" alt="image" src="https://github.com/user-attachments/assets/d153f44b-b353-4f08-9e5e-787261b6bc8a" />
 ](https://upload.wikimedia.org/wikipedia/commons/7/77/Unix_history-simple.svg)
+
+[µ P.AS©II dT ⟨🗾ЯR₾Э€VÆRSALT reversalt ⟩ TbIi©$Å.₽](https://www.ascii-code.com/)
+
+## [ʊ HTMLnumericalcharacterreferencecode1to999](https://www.hardweb.com.au/XHTMLnumericalcharacterreferencecode1to999javascript.html)
+
+# [ⴔ letters numeracion](https://ru.wikipedia.org/wiki/Грузинское_письмо)
+
+<img width="40" height="43" alt="image" src="https://github.com/user-attachments/assets/fcb121e4-915a-4760-8ccf-bb944ad1230b" />
+
+
 ___
 ___
 
