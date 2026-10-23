@@ -40,7 +40,7 @@ https://barionleg.github.io/dropcap.js/dropcap-demo.html
 
 <img width="946" height="498" alt="image" src="https://github.com/user-attachments/assets/09847e3c-7a8c-4ebe-85c9-8294ec5cb91f" />
 
-# Cyrillica. Physic Chemie Ski Py_C_Ckuü = Русский or ur. (so called .ru)  ru-RUS
+# [Cyrillica. Physic Chemie Ski Py_C_Ckuü = Русский or ur. (so called .ru)  ru-RUS](https://barionleg.github.io/dropcap.js/ru-rus.html)
 
 https://barionleg.github.io/dropcap.js/dropcap-demo2.html
 
