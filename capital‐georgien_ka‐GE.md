@@ -2,6 +2,9 @@
 
 capital-georgien_ka-GE
 
+## Შეცდომა Შეგხვდეს? არ მოგერიდოს, ან Შეასწორე ან დამიკავᲨირდი ... 
+
+
 # [DOWNLOAD from releases](https://github.com/barionleg/capital-georgien/releases/tag/1.0) 
 
 ka-GE.rar unzip (unrar) and install via setup.exe on WINDOWS Maschine. After install restart computer and in language menu you will get 
