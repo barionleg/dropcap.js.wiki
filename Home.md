@@ -31,10 +31,16 @@ it arrive nearly such:
 
 <!-- ![image](https://github.com/user-attachments/assets/e8372f88-2589-49f8-8275-61d73e8cffe1)-->
 
+# [Hiberno-Eirish (Eire Irland)](https://barionleg.github.io/dropcap.js/ga-ie.html)
+
+[<img width="250" height="328" alt="image" src="https://github.com/user-attachments/assets/7fd395a0-af90-4e4d-84e9-b6a3cecac8e8" />
+](https://en.wikipedia.org/wiki/Hiberno-English)
+
 https://barionleg.github.io/dropcap.js/dropcap-demo.html
 
 <img width="946" height="498" alt="image" src="https://github.com/user-attachments/assets/09847e3c-7a8c-4ebe-85c9-8294ec5cb91f" />
 
+# Cyrillica. Physic Chemie Ski Py_C_Ckuü = Русский or ur. (so called .ru)  ru-RUS
 
 https://barionleg.github.io/dropcap.js/dropcap-demo2.html
 
@@ -44,7 +50,9 @@ https://barionleg.github.io/dropcap.js/kodbook/kbltab.pdf
 
 <img width="454" height="478" alt="image" src="https://github.com/user-attachments/assets/bb35bd36-fc35-4e4d-849c-6b683e649f3b" />
 
-[https://barionleg.github.io/dropcap.js/dropcap-demo3.html](https://barionleg.github.io/dropcap.js/dropcap-demo3.html#:~:text=%E1%83%A1%E1%83%90%E1%83%AD%E1%83%98%E1%83%A0%E1%83%9D%20%E1%83%AC%E1%83%94%E1%83%A1%E1%83%A1%20%E1%83%90%E1%83%9C%E1%83%98%E1%83%AD%E1%83%94%E1%83%91%E1%83%A1.-,%E1%B2%B0%E1%B2%90%E1%B2%94,-HAE%20U%2B10F0)
+# [ka-GE Georgien](https://barionleg.github.io/dropcap.js/ka-ge.html) 
+
+[https://barionleg.github.io/dropcap.js/dropcap-demo3.html](https://barionleg.github.io/dropcap.js/dropcap-demo3.html)
 
 <img width="937" height="472" alt="image" src="https://github.com/user-attachments/assets/4b8f3ec8-d2d0-46c8-9071-1f001f775fbe" />
 
