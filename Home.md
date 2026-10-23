@@ -153,7 +153,16 @@ ___
 Დამატებები: ზედა და ქვედა (ექსპერიმენტი 1) რეგისტრის ხარაქტერები (ხასიათები, იგულისხმება სიმბოლოები) ¹²³⁴... ℞ .. 
 
 
+___
+___
 
+
+# You can Prolongue that work with known to you languages 
+
+https://en.wikipedia.org/wiki/List_of_ISO_639_language_codes 
+
+
+<img width="676" height="540" alt="image" src="https://github.com/user-attachments/assets/f3600c8e-2228-4f42-b1c0-0a9727107456" />
 
 
 
