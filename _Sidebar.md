@@ -1,4 +1,4 @@
-[IPA](https://de.wikipedia.org/wiki/Liste_der_IPA-Zeichen) [API](https://en.wikipedia.org/wiki/API) (IRA) Lautschriftzeichen Françhi'$ (Françhid) [webinator](https://web.archive.org/web/20160312134239/https://www.bartleby.com/cgi-bin/texis/webinator/sitesearch?FILTER=col107&query=84&x=0&y=0)
+[IPA](https://de.wikipedia.org/wiki/Liste_der_IPA-Zeichen) [CLI](https://en.wikipedia.org/wiki/Command-line_interface) [API](https://en.wikipedia.org/wiki/API) (IRA) Lautschriftzeichen Françhi'$ (Françhid) [webinator](https://web.archive.org/web/20160312134239/https://www.bartleby.com/cgi-bin/texis/webinator/sitesearch?FILTER=col107&query=84&x=0&y=0)
 
 **Deutsch**: Eine Händebruckt dient wie gesprochene Sprache der zwischenmenschlichen Kommunikation. 
 
