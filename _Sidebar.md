@@ -1,4 +1,4 @@
-[IPA](https://de.wikipedia.org/wiki/Liste_der_IPA-Zeichen) API (IRA) Lautschriftzeichen Françhi'$ (Françhid) [webinator](https://web.archive.org/web/20160312134239/https://www.bartleby.com/cgi-bin/texis/webinator/sitesearch?FILTER=col107&query=84&x=0&y=0)
+[IPA](https://de.wikipedia.org/wiki/Liste_der_IPA-Zeichen) [API](https://en.wikipedia.org/wiki/API) (IRA) Lautschriftzeichen Françhi'$ (Françhid) [webinator](https://web.archive.org/web/20160312134239/https://www.bartleby.com/cgi-bin/texis/webinator/sitesearch?FILTER=col107&query=84&x=0&y=0)
 
 **Deutsch**: Eine Händebruckt dient wie gesprochene Sprache der zwischenmenschlichen Kommunikation. 
 
@@ -17,4 +17,5 @@
 
 <img width="500" height="775" alt="image" src="https://github.com/user-attachments/assets/46eeb622-bc8c-46df-9e4f-25db17d54bb3" />
 
-
+[<img width="500" height="333" alt="image" src="https://github.com/user-attachments/assets/d38d45d8-6fce-4a56-bed7-6bdf60879351" />
+](https://en.wikipedia.org/wiki/Punched_paper_tape)
