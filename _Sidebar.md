@@ -1,4 +1,4 @@
-Lautschriftzeichen Français
+IPA API (IRA) Lautschriftzeichen Françhi'$ (Françhid)
 
 **Deutsch**: Eine Händebruckt dient wie gesprochene Sprache der zwischenmenschlichen Kommunikation. 
 
@@ -11,3 +11,7 @@ Lautschriftzeichen Français
 <img width="345" height="778" alt="CHF_1000_9_front" src="https://github.com/user-attachments/assets/5e489fd8-6d87-4f7b-bc3e-39c8543c0d8a" />
 
 1000-[Franken](https://de.wikipedia.org/wiki/Schweizer_Franken)-Schein mit [Lautschriftzeichen](https://de.wikipedia.org/wiki/Liste_der_IPA-Zeichen) auf seiner [Erdkugel](https://de.wikipedia.org/wiki/Globus)
+
+Pronation and supination are movements that occur at the radioulnar joints.
+
+<img width="500" height="775" alt="image" src="https://github.com/user-attachments/assets/46eeb622-bc8c-46df-9e4f-25db17d54bb3" />
