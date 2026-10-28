@@ -1,0 +1,11 @@
+**Deutsch**: Eine Händebruckt dient wie gesprochene Sprache der zwischenmenschlichen Kommunikation. 
+
+**Français**: La main comme la parole est un moyen de communication avec les autres. 
+
+**Italiano**: La stretta di mano cosi come la parola serve alla comunicazione interpersonale. 
+
+**Rumantsch**: Dar il maun e sco discurrer in med da communicar cun ils auters.
+
+<img width="345" height="778" alt="CHF_1000_9_front" src="https://github.com/user-attachments/assets/5e489fd8-6d87-4f7b-bc3e-39c8543c0d8a" />
+
+1000-[Franken](https://de.wikipedia.org/wiki/Schweizer_Franken)-Schein mit [Lautschriftzeichen](https://de.wikipedia.org/wiki/Liste_der_IPA-Zeichen) auf seiner [Erdkugel](https://de.wikipedia.org/wiki/Globus)
