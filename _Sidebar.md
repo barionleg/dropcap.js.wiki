@@ -12,6 +12,6 @@ IPA API (IRA) Lautschriftzeichen Françhi'$ (Françhid)
 
 1000-[Franken](https://de.wikipedia.org/wiki/Schweizer_Franken)-Schein mit [Lautschriftzeichen](https://de.wikipedia.org/wiki/Liste_der_IPA-Zeichen) auf seiner [Erdkugel](https://de.wikipedia.org/wiki/Globus)
 
-Pronation and supination are movements that occur at the radioulnar joints.
+[Pronation and supination](https://www.kenhub.com/en/library/anatomy/pronation-and-supination) are movements that occur at the radioulnar joints.
 
 <img width="500" height="775" alt="image" src="https://github.com/user-attachments/assets/46eeb622-bc8c-46df-9e4f-25db17d54bb3" />
