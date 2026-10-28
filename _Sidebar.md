@@ -1,3 +1,5 @@
+Lautschriftzeichen Français
+
 **Deutsch**: Eine Händebruckt dient wie gesprochene Sprache der zwischenmenschlichen Kommunikation. 
 
 **Français**: La main comme la parole est un moyen de communication avec les autres. 
